@@ -1,0 +1,5 @@
+gmsh==4.15.2
+ipykernel>=6.29,<8
+matplotlib>=3.9,<4
+numpy>=2.0,<3
+scipy>=1.14,<2
